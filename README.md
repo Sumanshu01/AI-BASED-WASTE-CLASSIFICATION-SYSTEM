@@ -98,7 +98,7 @@ Class: Organic, Confidence: 92.34%
 
 ## 📝 Developer
 **Sumanshu Jindal**
-- Email: *[your-email@example.com]*
+- Email: *sumanshujindal01@gmail.com*
 - GitHub: https://github.com/sumanshujindal
 
 Feel free to reach out for collaboration! 🌟
